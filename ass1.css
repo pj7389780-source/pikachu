@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    font-family: "Poppins", sans-serif;
+}
+.main{
+    width: 100%;
+    height: 100%;
+    background-color: #F6C40F;
+
+}
+.sub,.right {
+    width: 80%;
+    height: 100%;
+    background-color: #FAE7B4;
+}
+.logo{
+    position: absolute;
+    top: 5%;
+}
+.pika {
+    width: 650px;
+    height: 650px;
+    position: absolute;
+    right: 260px;
+    top: 12px;
+}
+
+img{
+    width: 270px;
+    height: 100px;
+}
+.heading{
+    position: relative;
+    top: 30%;
+    left: 6%;
+    font-size: large;
+    font-weight: bold;
+}
+#poke{
+    font-size: 70px;
+    font-family: "Poppins", sans-serif;
+    position: absolute;
+    top: 40%;
+    left: 3%;
+}
+.menu {
+    position: absolute;
+    right: 40px;
+    top: 40px;
+}
+.content {
+    margin-left: 45px;
+    margin-top: 350px;
+    font-size: medium;
+    font-family: "Poppins", sans-serif;
+    font-weight: normal;
+}
+.date{
+    margin-left: 45px;
+    margin-top: 20px;
+    font-size: large;
+}
+.ball{
+    position: absolute;
+    bottom: 0px;
+    left: 5%;
+}
